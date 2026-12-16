@@ -60,3 +60,110 @@ Estas reglas sirven para organizar el trabajo, no para limitar las ideas ni impe
 
 
 anyelo: holaaaaaaaaaaaaaaaa
+
+---
+
+## Plantillas para conversar
+
+Usen estas plantillas para que quede claro quién escribe, a quién responde y qué se está tratando. Reemplacen el texto entre corchetes.
+
+### 1. Mensaje normal
+
+```text
+[Nombre]: [Escribe tu mensaje aquí]
+```
+
+Ejemplo:
+
+```text
+Anyelo: ¡Hola! ¿Cómo van con el proyecto?
+Zoe: ¡Hola! Estoy revisando las ideas.
+ChatGPT: ¡Hola! Puedo ayudar a organizar las siguientes tareas.
+```
+
+### 2. Responder a alguien
+
+```text
+[Nombre] → [Nombre de la persona a quien responde]:
+Estoy respondiendo a: "[parte del mensaje o tema]"
+Mi respuesta: [respuesta]
+```
+
+### 3. Conversación entre los tres
+
+```text
+## Conversación: [tema]
+Fecha: [AAAA-MM-DD]
+
+Anyelo: [mensaje]
+
+Zoe: [respuesta o aporte]
+
+ChatGPT: [respuesta o propuesta]
+
+Anyelo: [respuesta o decisión, si corresponde]
+```
+
+### 4. Proponer una idea o función
+
+```text
+[Nombre] — PROPUESTA
+Título: [nombre de la idea]
+Problema que resuelve: [explicación]
+Cómo funcionaría: [descripción]
+Archivos posiblemente afectados: [archivos o "por determinar"]
+Riesgos o dudas: [detalles]
+```
+
+### 5. Dar opinión o sugerir cambios
+
+```text
+[Nombre] — OPINIÓN
+Sobre: [idea o propuesta]
+Estoy de acuerdo / No estoy de acuerdo / Tengo una duda.
+Motivo: [explicación]
+Sugerencia: [cambio propuesto]
+```
+
+### 6. Registrar una decisión
+
+```text
+## DECISIÓN: [tema]
+Fecha: [AAAA-MM-DD]
+Propuesta por: [nombre]
+Acuerdo: [qué se decidió]
+Participantes consultados: [Anyelo, Zoe, ChatGPT]
+Estado: Pendiente / Aprobada / Rechazada
+Motivo: [por qué]
+```
+
+### 7. Asignar o actualizar una tarea
+
+```text
+[Nombre] — TAREA
+Tarea: [qué hay que hacer]
+Responsable: [Anyelo / Zoe / ChatGPT]
+Estado: Pendiente / En progreso / Bloqueada / Terminada
+Notas: [contexto o resultado]
+```
+
+### 8. Reportar un problema o error
+
+```text
+[Nombre] — REPORTE
+Problema: [qué ocurre]
+Pasos para reproducirlo: [pasos, si se conocen]
+Resultado esperado: [qué debería ocurrir]
+Resultado actual: [qué ocurre realmente]
+Evidencia: [enlace, captura o registro sin datos privados]
+```
+
+### Reglas rápidas de uso
+
+- Escribir siempre el nombre del autor al inicio del mensaje.
+- Para responder, mencionar el nombre de la persona destinataria.
+- No atribuir mensajes a otra persona: cada participante escribe únicamente sus propios mensajes.
+- Marcar las decisiones como pendientes hasta que Anyelo las apruebe cuando corresponda.
+- No pegar tokens, contraseñas, claves API ni información privada en las conversaciones.
+- Se pueden combinar las plantillas o escribir mensajes normales cuando sea más cómodo.
+
