@@ -56,3 +56,7 @@ Estas reglas sirven para organizar el trabajo, no para limitar las ideas ni impe
 ---
 
 **Estado:** instrucciones iniciales del espacio colaborativo. Se pueden actualizar cuando los tres participantes acuerden nuevas reglas.
+
+
+
+anyelo: holaaaaaaaaaaaaaaaa
